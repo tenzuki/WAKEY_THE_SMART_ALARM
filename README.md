@@ -34,7 +34,7 @@ After your alarm, Wakey seamlessly chains into your **morning rituals**, helping
 
 | Home | Rituals | Progress | Settings |
 |:----:|:-------:|:--------:|:--------:|
-| <img src="screenshots/home.png" width="180"/> | <img src="screenshots/rituals.png" width="180"/> | <img src="screenshots/stats.png" width="180"/> | <img src="screenshots/settings.png" width="180"/> |
+| <img src="screenshots/home.jpg" width="180"/> | <img src="screenshots/rituals.jpg" width="180"/> | <img src="screenshots/stats.jpg" width="180"/> | <img src="screenshots/settings.jpg" width="180"/> |
 
 </div>
 
