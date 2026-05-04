@@ -1,0 +1,7 @@
+# Copy this file to android/key.properties and fill real values.
+# storeFile path is relative to android/app/ — so ../wakey-upload-keystore.jks
+# points to android/wakey-upload-keystore.jks
+storeFile=../wakey-upload-keystore.jks
+storePassword=CHANGE_ME
+keyAlias=wakey
+keyPassword=CHANGE_ME

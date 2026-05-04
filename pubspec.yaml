@@ -1,0 +1,42 @@
+name: wakey
+description: "Wakey behavioral alarm app"
+publish_to: 'none'
+version: 1.1.0+11
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  sensors_plus: ^6.1.2
+  fl_chart: ^1.0.0
+  confetti: ^0.7.0
+  shared_preferences: ^2.5.3
+  google_fonts: ^6.3.1
+  google_mobile_ads: ^5.3.1
+  in_app_purchase: ^3.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path_android: "reference/logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "reference/logo.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/reference/
